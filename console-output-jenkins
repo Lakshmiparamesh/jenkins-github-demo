@@ -1,0 +1,32 @@
+Started by GitHub push by Lakshmiparamesh
+Running as SYSTEM
+Building in workspace /var/lib/jenkins/workspace/github-auto-build
+The recommended git tool is: NONE
+using credential github-creds
+ > git rev-parse --resolve-git-dir /var/lib/jenkins/workspace/github-auto-build/.git # timeout=10
+Fetching changes from the remote Git repository
+ > git config remote.origin.url https://github.com/Lakshmiparamesh/jenkins-github-demo # timeout=10
+Fetching upstream changes from https://github.com/Lakshmiparamesh/jenkins-github-demo
+ > git --version # timeout=10
+ > git --version # 'git version 2.50.1'
+using GIT_ASKPASS to set credentials 
+ > git fetch --tags --force --progress -- https://github.com/Lakshmiparamesh/jenkins-github-demo +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > git rev-parse refs/remotes/origin/main^{commit} # timeout=10
+Checking out Revision 9dd826feae12e0714e8312ed775a98b4199d9145 (refs/remotes/origin/main)
+ > git config core.sparsecheckout # timeout=10
+ > git checkout -f 9dd826feae12e0714e8312ed775a98b4199d9145 # timeout=10
+Commit message: "test email trigger"
+ > git rev-list --no-walk 3a8d64384103b9f62427fc5611e5dd55c203d16b # timeout=10
+No emails were triggered.
+[github-auto-build] $ /bin/sh -xe /tmp/jenkins2754891668183669528.sh
++ chmod +x build.sh
++ ./build.sh
+Build started at Sun Aug 30 06:36:18 UTC 2026
+Hello from Jenkins CI/CD pipeline
+Build completed successfully
+second commit test
+third commit test
+Email was triggered for: Always
+Sending email for trigger: Always
+Sending email to: laxmiagcl29@gmail.com lakshmisagciousinfo@gmail.com
+Finished: SUCCESS
